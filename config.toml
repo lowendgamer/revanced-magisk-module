@@ -21,8 +21,8 @@ included-patches = "'Change header' 'Custom branding'"
 ###version = "21.35.448"
 ###version = "21.30.216"
 ###archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
-#direct-dlurl = "https://github.com/E85Addict/APKs/releases/download/com.google.android.youtube/com.google.android.youtube-21.35.448-all.apk"
-direct-dlurl = "https://github.com/peternmuller/YTYTM-APK/releases/download/1/com.google.android.youtube-21.35.448-all.apk"
+direct-dlurl = "https://github.com/E85Addict/APKs/releases/download/com.google.android.youtube/com.google.android.youtube-21.40.166-all.apk"
+#direct-dlurl = "https://github.com/peternmuller/YTYTM-APK/releases/download/1/com.google.android.youtube-21.35.448-all.apk"
 
 #[Boost]
 #app-name = "Boost"
